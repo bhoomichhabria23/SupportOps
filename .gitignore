@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.tsupgrader/
+backend/.venv/
+backend/data/
