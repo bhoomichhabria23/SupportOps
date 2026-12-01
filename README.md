@@ -20,9 +20,9 @@ SupportOps is a full-stack customer support management platform designed to stre
 | Frontend | Backend | Database & AI |
 |---|---|---|
 | React | Python | MongoDB |
-| Vite | FastAPI | 
-| React Router | Uvicorn | Groq API |
-| Tailwind CSS | PyMongo | Sentence Transformers |
+| Vite | FastAPI | Groq API |
+| React Router | Uvicorn | Sentence Transformers |
+| Tailwind CSS | PyMongo | 
 | Recharts |
 
 ## **User Roles**
